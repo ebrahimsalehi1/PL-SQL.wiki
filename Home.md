@@ -1,0 +1,2 @@
+## Welcome to the Ebrahim Salehi PL-SQL learning serieos files !
+in this folder you can see every file that has been named with p031 which means video number PL_SQL_031_... in site Aparat ([Click here to view](https://www.aparat.com/video/video/listuser/view/list/dashboard/yes/list_type/all/username/ebrahim_salehi)).
